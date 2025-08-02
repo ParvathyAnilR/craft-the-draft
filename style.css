@@ -1,0 +1,53 @@
+*{
+    margin:0;
+}
+
+header{
+    background-color: rgb(99, 4, 62);
+}
+header img{
+    width:100px;
+    height:80px;
+    border-radius: 50%;
+}
+header nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+header nav ul{
+    display:flex;
+    justify-content:space-between ;
+    list-style: none;
+}
+header nav ul li{
+    padding:20px;
+}
+header nav ul li a{
+    color:aliceblue;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(231, 157, 224);
+}
+#container{
+    display:flex;
+    align-items: center;
+    margin-top: 30px;
+}
+#container img{
+    width:200px;
+    height:150px;
+}
+.content{
+    background-color: rgb(206, 158, 203);
+    border-radius:30px ;
+}
+.content button{
+    background-color: rgb(160, 121, 148);
+    
+}
+footer{
+    position:fixed;
+    
+}
